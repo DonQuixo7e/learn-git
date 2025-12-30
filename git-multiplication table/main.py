@@ -4,7 +4,7 @@ def show_output():
     number = int(number_input.get())
 
     if number == 0:
-        output_lebel.configure(text='ไอดำ')
+        output_lebel.configure(text='ไหนว่าจะไม่หลอกกัน')
         return
 
     output = ''
